@@ -1,0 +1,22 @@
+:root {
+    --cor-destaque:#A78BFA;
+    --cor-secundaria:#2D264B;    
+    --cor-branca: #fff;
+    --cor-bg-roxo-escuro:#1E1B2E;    
+    --cor-texto: #E5E5E5;
+    --cor-texto-secundario: #9CA3AF;    
+    --cor-roxo-neon: #7C3AED;
+  }
+    
+  :root {
+    --fonte-primaria: 'Poppins', sans serif;
+    --fonte-secundaria: 'Raleway', sans serif;
+    --fonte-gigante: 4.5rem;
+    --fonte-extra-grande: 3rem;
+    --fonte-grande: 2.4rem;
+    --fonte-normal: 1.6rem;
+  }
+  
+  :root {
+    --mobile-padding: 30px;
+  }
